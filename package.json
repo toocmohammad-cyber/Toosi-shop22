@@ -1,0 +1,10 @@
+{
+  "name": "toosi-shop",
+  "version": "1.0.0",
+  "description": "Static demo store for لوازم خانگی طوسی",
+  "scripts": {
+    "start": "serve -s . -l 3000",
+    "preview": "live-server --port=3000"
+  },
+  "devDependencies": {}
+}

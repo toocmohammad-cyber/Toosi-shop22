@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="80" viewBox="0 0 320 80">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#eceff1"/>
+      <stop offset="1" stop-color="#cfd8dc"/>
+    </linearGradient>
+  </defs>
+  <rect rx="12" width="320" height="80" fill="url(#g)"/>
+  <g font-family="Tahoma, Arial, sans-serif" font-weight="700" fill="#263238">
+    <text x="24" y="48" font-size="28">طوسی</text>
+    <text x="88" y="48" font-size="18" fill="#546e7a">لوازم خانگی</text>
+  </g>
+  <circle cx="270" cy="40" r="20" fill="#90a4ae"/>
+  <g transform="translate(262,32)" fill="#ffffff">
+    <rect x="-8" y="-2" width="16" height="4" rx="1"/>
+    <rect x="-2" y="6" width="4" height="8" rx="1"/>
+  </g>
+</svg>
